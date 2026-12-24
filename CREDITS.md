@@ -5,7 +5,7 @@ This is the same text that ships inside the pack as MAPDATA_LICENSE.txt.
 ~~~text
 MINI MAP QUEST MAP-DATA PACK - NOTICE AND CREDITS
 =================================================
-Pack date: 2026-12-14
+Pack date: 2026-12-24
 
 PLEASE READ FIRST
 - This pack is an UNOFFICIAL, FREE, NON-COMMERCIAL fan project. It is for PERSONAL, NON-COMMERCIAL use only.
@@ -122,8 +122,12 @@ material: non-commercial use only, share-alike, credit SPT and tarkov.dev.
 Changes made: the data was converted from tarkov.dev's JSON output into Mini Map Quest's text formats (one line per point,
 with a short info card); points were grouped into Mini Map Quest layers.
 Credit line for the basic loot locations:
-  Basic loot locations: container positions and loose-loot spawn points from tarkov.dev's public data (https://tarkov.dev); the loose-loot spawn points (the Valuable, Loose Loot and Key spawn markers) originate from Single Player Tarkov (SPT) server data, which tarkov.dev's data manager downloads, CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+  Basic loot locations: container positions and loose-loot spawn points from tarkov.dev's public data (https://tarkov.dev); the loose-loot spawn points (the High Value Loose Loot, Loose Loot and Key spawn markers) originate from Single Player Tarkov (SPT) server data, which tarkov.dev's data manager downloads, CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
   Per-item lists and spawn chances were removed. Spots you add yourself need no credit.
+Loot downloaded in Mini Map Quest itself (Loot menu or tray > Update loot from tarkov.dev, v0.7.7) comes straight from tarkov.dev's
+public JSON API (https://json.tarkov.dev/regular/maps, /items and their English names; https://tarkov.dev/api; it replaced tarkov.dev's retired GraphQL API) and is converted on your PC into the same basic format
+(data\tarkovdev\<map>.layers.txt and .loottypes.txt: location, simple name, category, floor, one loose-loot type; no item lists,
+no spawn chances, no prices; the item file also lists market prices, which are discarded as it is read). The same credits and the CC BY-NC-SA 4.0 terms above apply to those files.
 
 
 PART 5 - QUEST LISTS: LICENCE UNKNOWN

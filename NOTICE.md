@@ -12,7 +12,7 @@ Each part keeps the terms of its own source (full text and links: [CREDITS.md](C
 | Loot spots (basic: location, name, category, floor), extracts, transits, spawns, locked doors | tarkov.dev's public data; the loose-loot spawn points originate from Single Player Tarkov (SPT) server data (Refringe) | Treated as CC BY-NC-SA 4.0 (credit SPT and tarkov.dev, non-commercial, share-alike) |
 | Quest lists | tarkov.dev API output (Escape from Tarkov Wiki text, TarkovTracker/tarkovdata) | Unknown. Included in good faith; will be removed on request |
 
-Basic loot locations: container positions and loose-loot spawn points from tarkov.dev's public data (https://tarkov.dev); the loose-loot spawn points (the Valuable, Loose Loot and Key spawn markers) originate from Single Player Tarkov (SPT) server data, which tarkov.dev's data manager downloads, CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Per-item lists and spawn chances were removed.
+Basic loot locations: container positions and loose-loot spawn points from tarkov.dev's public data (https://tarkov.dev); the loose-loot spawn points (the High Value Loose Loot, Loose Loot and Key spawn markers) originate from Single Player Tarkov (SPT) server data, which tarkov.dev's data manager downloads, CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Per-item lists and spawn chances were removed.
 
 The GPL of the-hideout's programs covers their code, not this data, and no GPL code is in the pack.
 
