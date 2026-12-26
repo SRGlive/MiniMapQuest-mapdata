@@ -36,3 +36,7 @@ Use this pack for personal, non-commercial purposes only and share it only under
 This is an unofficial derivative. It is not endorsed by the tarkov.dev maintainers or by Battlestate Games Limited. *Escape from Tarkov* is a trademark of
 Battlestate Games Limited; this repository contains no game logos, art, audio or models beyond what tarkov.dev itself publishes under the terms above.
 The maintainer of this repository claims no ownership of any of that data.
+
+## Community & Support
+
+Questions or help with Mini Map Quest: join the **[MMQ.live Discord](https://discord.gg/W92PBZqf2f)**.
